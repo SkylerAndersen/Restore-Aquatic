@@ -11,6 +11,8 @@ GameObject:
   - component: {fileID: 2023471940628351088}
   - component: {fileID: 3548846701026167439}
   - component: {fileID: 1935707073013044336}
+  - component: {fileID: 2306739017619798092}
+  - component: {fileID: -5305935925547374284}
   m_Layer: 0
   m_Name: TigerShark
   m_TagString: Untagged
@@ -58,6 +60,11 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -79,7 +86,46 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &2306739017619798092
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8990027941686937485}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8449081a90f502d43a6c9641e11c4fc0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SharkAI
+  player: {fileID: 0}
+  detectionDistance: 2.5
+  swimSpeed: 5
+  turnSpeed: 7
+  retreatDistance: 50
+  swimming: {fileID: 0}
+--- !u!114 &-5305935925547374284
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8990027941686937485}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1420a6eb54d7d3d47824516032544a9b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SharkAnimation
+  headPosZ: 1
+  tailPosZ: -1
+  verticalAmp: 0.015
+  swimFreq: 1.5
+  swimAmp: 0.12
+  waveCycle: 1.5
+  tailStart: 0.15
