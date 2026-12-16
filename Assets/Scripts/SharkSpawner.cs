@@ -43,9 +43,11 @@ public class SharkSpawner : MonoBehaviour{
 
     private void SpawnShark(){
 
-        //chooses random spot away from player
-        Vector2 randomDir = Random.insideUnitCircle.normalized;
-        Vector3 spawnPos = player.position + new Vector3(randomDir.x, 0f, randomDir.y) * spawnDistance;
+        //chooses random spot away from player within sight range
+        float randAngle = (Random.Range(-55f,55f)) * Mathf.Deg2Rad;
+        Vector3 randomDir = new Vector3(Mathf.Sin(randAngle), 0f, Mathf.Cos(randAngle));
+
+        Vector3 spawnPos = player.position + randomDir * spawnDistance;
 
         Vector3 directionToPlayer = player.position - spawnPos;
 

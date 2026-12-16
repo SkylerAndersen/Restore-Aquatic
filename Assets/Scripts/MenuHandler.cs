@@ -4,13 +4,13 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class MenuHandler : MonoBehaviour{
-    
-    public void StartButton(){
+
+    public void StartTutButton(){
         Debug.Log("starting tutorial");
         SceneManager.LoadScene("TutorialScene");
     }
 
-    public void TutorialButton(){
+    public void StartGameButton(){
         Debug.Log("starting game");
         SceneManager.LoadScene("GameScene");
     }
@@ -20,5 +20,10 @@ public class MenuHandler : MonoBehaviour{
         Application.Quit();
 
         UnityEditor.EditorApplication.isPlaying = false;
+    }
+
+    public void Endgame(){
+        Debug.Log("endgame");
+        SceneManager.LoadScene("EndScene");
     }
 }
