@@ -866,7 +866,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 86781751}
         m_TargetAssemblyTypeName: MenuHandler, Assembly-CSharp
-        m_MethodName: TutorialButton
+        m_MethodName: StartGameButton
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
