@@ -47,10 +47,9 @@ public class CharacterFollow : MonoBehaviour
         // if we can see the shark, aim towards it
         if (canSeeShark)
         {
-            UnityEngine.Vector3 target_rot = UnityEngine.Quaternion.LookRotation(displacement).eulerAngles;
-            target_rot.x += 25f;
-            UnityEngine.Vector3 progress = UnityEngine.Vector3.Lerp(transform.rotation.eulerAngles, target_rot, blend);
-            transform.rotation = UnityEngine.Quaternion.Euler(progress.x, progress.y, progress.z);
+            UnityEngine.Quaternion target_rot = UnityEngine.Quaternion.LookRotation(displacement);
+            target_rot *= UnityEngine.Quaternion.Euler(25f, 0f, 0f);
+            transform.rotation = UnityEngine.Quaternion.Slerp(transform.rotation, target_rot, blend);
         }
     }
 }
