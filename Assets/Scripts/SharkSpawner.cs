@@ -8,7 +8,7 @@ public class SharkSpawner : MonoBehaviour{
     public float spawnInterval = 60f;
     public float spawnDistance = 100f;
 
-    private GameObject currShark;
+    public GameObject currShark;
     private Transform player;
 
     private void Start(){
