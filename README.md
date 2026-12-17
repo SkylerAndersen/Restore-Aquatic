@@ -10,30 +10,25 @@
 
 ## Current Target / Project Breif
 
-Currently we are targeting a 3D ocean exploration game, with recurring predators. The main game loop will involve collection trash while in amongst fish, and avoiding a shark.
+Currently we have a completed demo 3D ocean exploration game, with recurring predators. The main game loop involves collecting trash while in amongst coral, and avoiding a shark.
 
-Concrete Components (non-exhaustive):
- - Menu System
+Implemented Components:
+ - Main, Death, and Tooltip Menus
  - Player Movement
  - Scoreboard
  - Intelligent Shark
  - Randomized Trash Spawner (collectables)
- - Ocean and Other Environments
- - Ambient Audio
- - Danger-Telegraphing Audio
- - Action Soundeffects
+ - Ocean Environment
 
 ## Division of Labor
 
-Mostly, we are all excited to participate. We have not divided tasks based on category, but we are thusfar claiming individial components that intrigue us. The major components have been divided as follows:
-
  1. Skyler (S. Andersen)
-	NPC Movement Controllers (Intelligent Shark and such)
+	Built Camera Control, Light Features (directed and spot light), and player input system, and configured skybox. Contributed to: Player Movement, the environment.
  2. T (K. Truong)
-	Player Controller (Player Movement)
+	Built the NPC Controller (intelligent shark movement) and animation, as well as the menu system.  Contributed to: the environment (extensively)
  3. Nappie (K. Waterford)
-	Item Spawning (Randomized Trash Spawner for Collectables)
+	Built Item Spawning (Randomized Trash Spawner for Collectables) and animated the swimming. Contributed to player movement.
 
 ## Video Demo
 
-Here is the [Video Demo](https://drive.google.com/file/d/13IR1fAurZLg_EeHpDRKkDTP6IpLTOaok/view?usp=sharing) of the current state of the project gameplay.
+Here is the [Video Demo](https://drive.google.com/file/d/1Lxunc5eGHBFvaUWULZ0IhjMBBYSgYmSe/view?usp=sharing) of the current state of the project gameplay.
